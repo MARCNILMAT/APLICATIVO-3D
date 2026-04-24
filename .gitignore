@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+dist/
+.env
+npm-debug.log*
+
+# Vite
+dist-ssr/
+*.local
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# App Data
+workspace/
+database.db
+dump.rdb
